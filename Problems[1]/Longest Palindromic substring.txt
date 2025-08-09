@@ -1,0 +1,44 @@
+Problem Title: Longest Palindromic Substring
+📝 Problem Description:
+A palindrome is a string that reads the same forward and backward. Given a string s, your task is to find the longest palindromic substring in s.
+
+If there are multiple palindromic substrings of the same maximum length, you can return any one of them.
+
+✅ Input:
+A single string s containing lowercase English letters.
+
+🎯 Output:
+Print the longest palindromic substring present in the string.
+
+📌 Constraints:
+1 ≤ s.length ≤ 1000
+
+s contains only lowercase English letters (a to z)
+
+ 
+TC 1:
+input : "babad"
+output : "bab"
+
+TC 2:
+input : "cbbd"
+output : "bb"
+
+Hidden Testcases:
+
+TC1:
+input : "a"
+output : "a"
+
+TC2:
+input : "cbhdhdd"
+output : "hdh"
+
+TC3:
+input : "bb"
+output : "bb"
+
+TC4:
+input : "ac"
+output : "a"
+

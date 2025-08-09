@@ -1,0 +1,68 @@
+Problem: Check if Two Strings Are Anagrams
+Two strings are said to be anagrams if they contain the same characters with the same frequencies, but possibly in a different order.
+
+Your task is to write a program that takes two strings and checks whether they are anagrams of each other.
+
+🧾 Input Format:
+Two lines of input:
+
+The first line contains string S1
+
+The second line contains string S2
+
+📤 Output Format:
+Print "Anagram" if the two strings are anagrams.
+
+Otherwise, print "Not Anagram".
+
+✅ Constraints:
+1 ≤ Length of 𝑆1,𝑆2 ≤ 1000
+
+
+The strings contain only lowercase English letters.
+
+Spaces or special characters are not present.
+
+TC1:
+input :
+listen
+silent
+output :
+Anagram
+
+TC2:
+input :
+hello
+world
+output :
+Not Anagram
+
+Hidden Testcases:
+TC1:
+input :
+triangle
+integral
+output :
+Anagram
+
+TC2:
+input :
+abcd
+abcde
+output :
+Anagram
+
+TC3:
+input :
+aabbcc
+abcabc
+output :
+Anagram
+
+TC4:
+input :
+dusty
+study
+output:
+Anagram
+

@@ -1,0 +1,42 @@
+Problem: Longest Substring Without Repeating Characters
+You are given a string S. Your task is to find the length of the longest substring in S that contains no repeating characters.
+
+A substring is a contiguous sequence of characters within the string. The goal is to find the maximum length of such a sequence where each character appears only once.
+
+✅ Constraints:
+0≤Length of 𝑆 ≤ 10^4
+
+String may contain letters, digits, spaces, or symbols.
+
+The input string can contain any printable ASCII character.
+
+🧾 Input Format:
+A single line containing the string S.
+
+📤 Output Format:
+A single integer: the length of the longest substring with all unique characters.
+
+
+
+TC1:
+input : "abcabcbb"
+output : 3
+
+TC2:
+input : "bbbbb"
+output : 1
+
+Hidden Testcases:
+
+TC1:
+input : "pwwkew"
+output : 3
+
+TC2: 
+input : " "
+output : 1
+
+TC3:
+input : ""
+output : 0
+

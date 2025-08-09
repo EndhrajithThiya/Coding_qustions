@@ -1,0 +1,46 @@
+Problem: First Missing Positive
+Given an unsorted list of integers, your task is to find the smallest positive integer (greater than 0) that is missing from the list.
+
+The list can contain positive numbers, negative numbers, and zeros.
+
+You must return the lowest positive integer that does not exist in the list.
+
+✅ Constraints:
+1 ≤ Number of elements ≤ 10^5
+−2^31 ≤ Each number ≤ 2^31
+
+
+Time complexity of your solution should be close to O(n).
+
+Extra space usage should ideally be O(1) (in-place solution).
+
+🧾 Input Format:
+A single line with space-separated integers representing the array.
+
+📤 Output Format:
+A single integer: the smallest missing positive number.
+TC1:
+input :  1 2 0
+output : 3
+
+TC2:
+input : 3 4 -1 1
+output : 2
+
+Hidden testcases:
+TC1:
+input : 0 
+output : 1
+
+TC2:
+input : 1 6 7 5 4 2
+output : 3
+
+TC3:
+input : 7 8 9 11 12
+output : 1
+
+TC4:
+input : 1 2 9
+output : 3
+

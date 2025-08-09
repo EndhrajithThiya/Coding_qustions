@@ -1,0 +1,63 @@
+Problem: Reverse a String
+Your task is to write a program that reverses a given string.
+
+For example, if the input is "hello", the output should be "olleh".
+
+🧾 Input Format:
+A single line containing a string S (can include alphabets, numbers, and symbols).
+
+📤 Output Format:
+Output the reversed version of the input string.
+
+✅ Constraints:
+1 ≤ Length of S ≤ 1000
+
+The string may contain:
+
+Lowercase and uppercase English letters (a-z, A-Z)
+
+Digits (0-9)
+
+Special characters and spaces
+
+
+TC1:
+input :
+hello
+output :
+olleh
+
+TC2:
+input :
+123abc!
+output :
+!cba321
+
+Hidden Testcase:
+
+TC1:
+input :
+RaceCar
+output :
+raCecaR
+
+TC2:
+input :
+Welcome to 2025
+output :
+5202 ot emocleW
+
+
+TC3:
+input :
+@@##$$
+output :
+$$##@@
+
+
+TC4:
+input :
+a
+output :
+a
+ 

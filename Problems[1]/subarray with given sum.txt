@@ -1,0 +1,70 @@
+Problem: Subarray with Given Sum
+You are given an array of integers and a target integer K. Your task is to count the number of continuous subarrays whose sum is exactly equal to K.
+
+A subarray is a contiguous sequence of elements in the array.
+
+✅ Constraints:
+1 ≤ 𝑁 ≤ 100  (Number of elements in the array)
+
+−100 ≤ Each element ≤ 100
+−1000 ≤ 𝐾 ≤ 1000 
+
+🧾 Input Format:
+First line: Two integers separated by a space — N (number of elements) and K (target sum).
+
+Second line: N space-separated integers — the array elements.
+
+📤 Output Format:
+A single integer — the number of continuous subarrays whose sum is equal to K
+
+TC1: 
+Input:
+5 7
+3 4 7 2 -3
+
+Output:
+2
+
+TC2:
+Input:
+6 0
+1 -1 0 2 -2 0
+
+Output:
+5
+
+Hidden Testcases:
+
+TC1:
+input :
+8 5
+1 2 1 3 2 -1 1 2
+
+output :
+4
+
+TC2:
+input : 
+6 3
+1 -1 2 3 -2 1
+
+output : 
+3
+
+TC3:
+input :
+10 0
+0 0 0 0 0 0 0 0 0 0
+
+output : 
+55
+
+TC4:
+input :
+7 -5
+-2 -3 -1 2 -4 3 -1
+
+output :
+3
+
+

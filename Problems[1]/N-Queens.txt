@@ -1,0 +1,138 @@
+Problem: N Queens - Fill Remaining
+In a N × N chessboard, a few queens are already placed in the board on continuous rows in such a way that they do not attack each other. Your task is to place the remaining N - Q queens on the board such that:
+
+Each row has exactly one queen.
+
+No two queens attack each other (i.e., they do not share the same row, column, or diagonal).
+
+The existing positions of the queens are marked with 1, and empty cells are marked with 0.
+
+Note:
+A queen in chess can attack in all 8 directions (vertically, horizontally, and diagonally). In this problem, only N queens are present on the board, and no other pieces exist.
+
+Constraints:
+4≤𝑁≤10
+2≤Q≤N−1
+
+The already placed queens (1s) are present in Q distinct rows (starting from the top).
+
+Input Format:
+First line: An integer N, the size of the board.
+
+Next N lines: Each line contains N space-separated integers (either 0 or 1), representing one row of the board.
+
+Output Format:
+Output the N × N matrix after placing all N queens.
+
+Each line should contain N space-separated values (0 or 1).
+
+
+TC1:
+input :
+4
+0 1 0 0
+0 0 0 1
+0 0 0 0
+0 0 0 0
+
+output :
+0 1 0 0
+0 0 0 1
+1 0 0 0
+0 0 1 0
+
+TC2:
+input :
+8
+0 1 0 0 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 1
+1 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+
+output :
+0 1 0 0 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 1
+1 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0
+0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0
+
+
+Hidden Testcases:
+
+TC1:
+input :
+5
+0 1 0 0 0
+0 0 0 0 0
+0 0 0 1 0
+0 0 0 0 0
+0 0 0 0 0
+
+output:
+0 1 0 0 0
+0 0 0 0 1
+0 0 0 1 0
+1 0 0 0 0
+0 0 1 0 0
+
+TC2:
+input :
+6
+1 0 0 0 0 0
+0 0 0 1 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+
+output:
+1 0 0 0 0 0
+0 0 0 1 0 0
+0 0 1 0 0 0
+0 0 0 0 1 0
+0 0 0 0 0 1
+0 1 0 0 0 0
+
+
+TC3:
+input :
+4
+0 0 0 0
+0 0 0 0
+1 0 0 0
+0 0 0 1
+
+output :
+0 1 0 0
+0 0 1 0
+1 0 0 0
+0 0 0 1
+
+
+TC4:
+input :
+4
+0 0 1 0
+0 0 0 0
+0 1 0 0
+0 0 0 0
+
+output:
+0 0 1 0
+1 0 0 0
+0 1 0 0
+0 0 0 1
+
+
+
+
+
+
+

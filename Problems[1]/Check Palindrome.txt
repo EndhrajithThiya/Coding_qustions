@@ -1,0 +1,58 @@
+Problem: Check Palindrome String
+A palindrome is a word, number, or phrase that reads the same backward as forward. Your task is to write a program that checks if a given string is a palindrome.
+
+🧾 Input Format:
+A single line containing a string S.
+
+📤 Output Format:
+Output "YES" if the string is a palindrome.
+
+Otherwise, output "NO".
+
+✅ Constraints:
+1 ≤ Length of S ≤ 1000
+
+The string contains only:
+
+Lowercase or uppercase English letters (a-z, A-Z)
+
+Ignore Case Sensitive Comparison
+
+
+TC1:
+input :
+madam
+output :
+Yes
+
+TC2:
+input :
+hello
+output :
+No
+
+Hidden Testcases:
+TC1:
+input :
+Racecar
+output :
+Yes
+
+TC2:
+input :
+a
+output :
+Yes
+
+TC3:
+input :
+Malayalam
+output :
+Yes
+
+TC4:
+input :
+" "
+output :
+Yes
+

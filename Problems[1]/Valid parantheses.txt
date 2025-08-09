@@ -1,0 +1,41 @@
+Problem: Valid Parentheses
+Given a string S containing just the characters '(', ')', '{', '}', '[', and ']', determine if the input string is valid.
+
+A string is considered valid if:
+
+Open brackets are closed by the same type of brackets.
+
+Open brackets are closed in the correct order.
+
+✅ Constraints:
+1 ≤ Length of 𝑆 ≤ 10^4
+
+The string contains only the characters: (, ), {, }, [ and ].
+
+🧾 Input Format:
+A single line containing the string S.
+
+📤 Output Format:
+Output "true" (without quotes) if the string is valid, otherwise output "false".
+
+TC1:
+input : "()"
+output : true
+
+TC2:
+input : "()[]{}"
+output : true
+
+Hidden testcases:
+TC1:
+input : "(]"
+output : false
+
+TC2: 
+input : "([])"
+output : true
+
+TC3:
+input : "([)]"
+output : false
+

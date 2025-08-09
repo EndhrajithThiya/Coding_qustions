@@ -1,0 +1,63 @@
+Problem: Count Vowels and Consonants
+Write a program that counts the number of vowels and consonants in a given string.
+
+🧾 Input Format:
+A single line containing a string S.
+
+📤 Output Format:
+Output two integers separated by a space:
+
+First: number of vowels in the string.
+
+Second: number of consonants in the string.
+
+✅ Constraints:
+1 ≤ Length of S ≤ 1000
+
+The string contains only uppercase and lowercase English letters.
+
+Consider vowels to be: a, e, i, o, u (case insensitive)
+
+All other letters are consonants.
+
+
+TC1:
+input :
+HelloWorld
+output :
+3 7
+
+TC2:
+input :
+aeiou
+output :
+5 0
+
+Hidden Testcases:
+TC1:
+input :
+Programming
+output :
+3 8
+
+TC2:
+input :
+PYTHON
+output :
+1 5
+
+
+TC3:
+input :
+" "
+output :
+0 0
+
+TC4:
+input :
+beautifulDay
+output :
+6 6
+
+
+
